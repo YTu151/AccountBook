@@ -1,0 +1,21 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# app 模块的构建产物（AS 模板只排了根目录 /build）
+app/build/
+
+# 真机拉取的诊断副本：含真实账单数据库，绝不入库
+_dbcheck/
+_dbcheck_emu/
+data/
+
+# App 截图：含真实消费记录
+screen-*.png
